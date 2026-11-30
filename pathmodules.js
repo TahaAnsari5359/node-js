@@ -14,6 +14,7 @@ console.log(c)
 console.log(paths.sep);
 console.log(paths.win32);
 console.log(paths.posix);
+console.log(paths.delimiter);
 
 
 
